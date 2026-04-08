@@ -73,7 +73,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=naveenkumar-sakthivel&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=naveenkumar-sakthivel&theme=tokyonight&hide_border=true" height="150"/>
+  <img src="https://streak-stats.demolab.com?user=naveenkumar-sakthivel&theme=tokyonight&hide_border=true" height="150"/>
 </p>
 
 <p align="center">
